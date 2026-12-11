@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-dc-circuits-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DC circuits: Ohm's law, series and parallel, dividers, cells and the Wheatstone bridge, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
