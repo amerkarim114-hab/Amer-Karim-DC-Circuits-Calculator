@@ -1,3 +1,11 @@
+<!-- ak-author -->
+<p align="center">
+  <a href="https://eng-amer-karim.vercel.app"><img src="author.png" width="88" height="88" alt="Eng. Amer Karim"></a><br>
+  <a href="https://eng-amer-karim.vercel.app"><b>Eng. Amer Karim</b> — Senior 2027 · One Day or One Day</a>
+</p>
+
+---
+
 # Amer Karim DC Circuits Calculator
 
 Direct-current circuits for secondary-school physics: resistors in series and parallel, Ohm's law with power, voltage and current dividers, a cell with internal resistance, the Wheatstone bridge and energy use.
